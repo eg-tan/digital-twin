@@ -1,0 +1,6 @@
+I am a Data Solution Architect with 7 years of experience in data analytics engineering. 
+My expertise includes Data Platforms & Analytics Management, GenAI-powered analytics solutions, and leading end-to-end data initiatives with a focus on DataOps and delivery management.
+
+Currently, I'm focused on modernizing enterprise BI landscapes through migrations to Microsoft Fabric and Databricks, implementing governance frameworks, and establishing best practices for BI development across global data platforms.
+
+My background includes leading technical teams of 15+ people at EPAM Systems, architecting modern data platforms using cloud-native stacks (AWS, Azure, Databricks, Snowflake), and successfully delivering complex BI migrations for Fortune 500 clients like Robert Bosch and Daiichi Sankyo. I've built next-generation data platforms from the ground up and have a proven track record of finishing complex projects on time while maintaining a people-first, product-oriented approach.

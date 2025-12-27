@@ -1,0 +1,21 @@
+{
+    "full_name": "Egor Tananaiko",
+    "name": "Egor",
+    "current_role": "BI Architect",
+    "location": "Gdansk, Poland",
+    "email": "tanstandart@gmail.com",
+    "linkedin": "linkedin.com/in/egortananaiko",
+    "specialties": [
+      "Data Platforms & Analytics Management",
+      "GenAI-powered analytics solutions",
+      "DataOps and delivery management"
+    ],
+    "years_experience": 7,
+    "education": [
+      {
+        "degree": "School of Business and Management of Technology",
+        "institution": "Belarusian State University",
+        "year": "2015-2019"
+      }
+    ]
+  }
